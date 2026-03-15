@@ -1,0 +1,49 @@
+table{
+    width:100%;
+    border-collapse:collapse;
+    border:1px solid black;
+    margin:2px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+table th, table td{
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+table thead th{
+    background-color:blue;
+    color:white;
+}
+table tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+fieldset{
+    width:99,9%;
+    border:1px solid black;
+    margin:2px;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#fefdf5;
+}
+legend{
+    font-size:20px;
+    font-weight:bold;
+}
+input[type="text"], input[type="email"], input[type="tel"]{
+    background-color:#f9f9f9;
+}
+label[for="nome"], label[for="email"], label[for="telefone"]{
+    display:block;
+}
+label[for="comentario"]{
+    display:block;
+    font-weight:bold;
+    padding:10px;
+}
+textarea{
+    display:block;
+    background-color:#f4f4f4;
+    padding: 10px;
+}
+button{
+    border-radius:20;
+}
